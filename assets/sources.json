@@ -1,0 +1,66 @@
+{
+  "_comment": "Edit freely. kind: news | lab | analysis | research | community | society | policy. filter_ai: apply the AI keyword filter to general-interest feeds.",
+  "feeds": [
+    {"id": "techmeme", "name": "Techmeme", "kind": "news", "url": "https://www.techmeme.com/feed.xml", "filter_ai": true},
+    {"id": "mit-tech-review-ai", "name": "MIT Technology Review (AI)", "kind": "news", "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed"},
+    {"id": "verge-ai", "name": "The Verge (AI)", "kind": "news", "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"},
+    {"id": "ars-ai", "name": "Ars Technica (AI)", "kind": "news", "url": "https://arstechnica.com/ai/feed/"},
+    {"id": "techcrunch-ai", "name": "TechCrunch (AI)", "kind": "news", "url": "https://techcrunch.com/category/artificial-intelligence/feed/"},
+    {"id": "wired-ai", "name": "WIRED (AI)", "kind": "news", "url": "https://www.wired.com/feed/tag/ai/latest/rss"},
+    {"id": "404-media", "name": "404 Media", "kind": "news", "url": "https://www.404media.co/rss/", "filter_ai": true},
+    {"id": "rest-of-world", "name": "Rest of World", "kind": "society", "url": "https://restofworld.org/feed/latest/", "filter_ai": true},
+
+    {"id": "openai", "name": "OpenAI News", "kind": "lab", "url": "https://openai.com/news/rss.xml"},
+    {"id": "google-deepmind", "name": "Google DeepMind Blog", "kind": "lab", "url": "https://deepmind.google/blog/rss.xml"},
+    {"id": "google-ai", "name": "Google AI Blog", "kind": "lab", "url": "https://blog.google/technology/ai/rss/"},
+    {"id": "microsoft-source-ai", "name": "Microsoft Source (AI)", "kind": "lab", "url": "https://news.microsoft.com/source/topics/ai/feed/"},
+    {"id": "hugging-face", "name": "Hugging Face Blog", "kind": "lab", "url": "https://huggingface.co/blog/feed.xml"},
+
+    {"id": "import-ai", "name": "Import AI (Jack Clark)", "kind": "analysis", "url": "https://jack-clark.net/feed/"},
+    {"id": "simon-willison", "name": "Simon Willison", "kind": "analysis", "url": "https://simonwillison.net/atom/everything/", "filter_ai": true},
+    {"id": "one-useful-thing", "name": "One Useful Thing (Ethan Mollick)", "kind": "analysis", "url": "https://www.oneusefulthing.org/feed"},
+    {"id": "ai-snake-oil", "name": "AI Snake Oil (Narayanan & Kapoor)", "kind": "analysis", "url": "https://www.aisnakeoil.com/feed"},
+    {"id": "interconnects", "name": "Interconnects (Nathan Lambert)", "kind": "analysis", "url": "https://www.interconnects.ai/feed"},
+    {"id": "understanding-ai", "name": "Understanding AI (Timothy B. Lee)", "kind": "analysis", "url": "https://www.understandingai.org/feed"},
+    {"id": "exponential-view", "name": "Exponential View", "kind": "analysis", "url": "https://www.exponentialview.co/feed"},
+    {"id": "latent-space", "name": "Latent Space", "kind": "analysis", "url": "https://www.latent.space/feed"},
+    {"id": "benedict-evans", "name": "Benedict Evans", "kind": "analysis", "url": "https://www.ben-evans.com/benedictevans?format=rss"},
+    {"id": "stratechery", "name": "Stratechery (free posts)", "kind": "analysis", "url": "https://stratechery.com/feed/", "filter_ai": true},
+    {"id": "semianalysis", "name": "SemiAnalysis", "kind": "analysis", "url": "https://newsletter.semianalysis.com/feed"},
+    {"id": "the-gradient", "name": "The Gradient", "kind": "analysis", "url": "https://thegradient.pub/rss/"},
+    {"id": "platformer", "name": "Platformer", "kind": "analysis", "url": "https://www.platformer.news/rss/", "filter_ai": true},
+    {"id": "last-week-in-ai", "name": "Last Week in AI", "kind": "analysis", "url": "https://lastweekin.ai/feed"},
+
+    {"id": "castac", "name": "Platypus (CASTAC, anthropology of computing)", "kind": "society", "url": "https://blog.castac.org/feed/"},
+    {"id": "anthropology-news", "name": "Anthropology News (AAA)", "kind": "society", "url": "https://www.anthropology-news.org/feed/", "filter_ai": true},
+    {"id": "ai-now", "name": "AI Now Institute", "kind": "society", "url": "https://ainowinstitute.org/feed"},
+    {"id": "algorithmwatch", "name": "AlgorithmWatch", "kind": "society", "url": "https://algorithmwatch.org/en/feed/"},
+    {"id": "oxford-internet-institute", "name": "Oxford Internet Institute", "kind": "society", "url": "https://www.oii.ox.ac.uk/feed/", "filter_ai": true},
+    {"id": "pew-internet", "name": "Pew Research (Internet & Tech)", "kind": "society", "url": "https://www.pewresearch.org/internet/feed/", "filter_ai": true},
+    {"id": "nist", "name": "NIST News", "kind": "policy", "url": "https://www.nist.gov/news-events/news/rss.xml", "filter_ai": true},
+
+    {"id": "lobsters-ai", "name": "Lobsters (ai tag)", "kind": "community", "url": "https://lobste.rs/t/ai.rss"}
+  ],
+  "hacker_news": {"enabled": true, "min_points": 80, "max_items": 25},
+  "arxiv": {
+    "enabled": true,
+    "categories": ["cs.CY", "cs.HC"],
+    "max_results": 80,
+    "filter_ai": true
+  },
+  "x_public": {"_comment": "No login. Finds X posts linked or embedded in the fetched coverage and reads them through X's public oEmbed endpoint.", "enabled": true, "max_articles": 15, "max_posts": 30},
+  "x": {
+    "_comment": "Optional paid upgrade (search, lists, timeline). Needs authentication; see references/x-setup.md. X bills each returned post to the user's developer account. price_per_post_usd is for estimates only; check current X pricing.",
+    "max_posts": 60,
+    "price_per_post_usd": 0.005,
+    "queries": [
+      "(\"AI agent\" OR \"AI agents\" OR LLM OR \"frontier model\") (launch OR released OR benchmark OR evals) -is:retweet -is:reply lang:en",
+      "(AI OR LLM) (workers OR jobs OR \"my team\" OR students OR teachers OR nurses) -is:retweet -is:reply lang:en"
+    ],
+    "sort_order": "relevancy",
+    "accounts": [],
+    "list_ids": [],
+    "include_home_timeline": false
+  },
+  "ai_keywords": ["ai", "a.i.", "artificial intelligence", "llm", "llms", "language model", "language models", "gpt", "chatgpt", "claude", "gemini", "copilot", "llama", "openai", "anthropic", "deepmind", "mistral", "deepseek", "qwen", "xai", "grok", "agent", "agents", "agentic", "chatbot", "chatbots", "machine learning", "neural", "generative", "genai", "diffusion", "transformer", "inference", "gpu", "gpus", "nvidia", "fine-tuning", "reasoning model", "multimodal", "automation", "algorithm", "algorithms", "algorithmic"]
+}
