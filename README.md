@@ -21,6 +21,24 @@ An example daily read is in [examples/daily-read-2026-12-08.md](examples/daily-r
 - "Send me this every morning." → a recurring briefing, by default daily at 8:00 a.m. Pacific, on the channel you choose (email, Telegram, Slack, Discord, Teams or webhook; WhatsApp via an agent that lives there, such as Muse)
 - "Connect X." → optional paid X search; public X posts work without login
 
+## How to use it
+
+**Give it to any AI assistant and ask for a recurring briefing.** It works with ChatGPT, Claude,
+Gemini, Copilot, Muse and other assistants that can browse the web. Paste this:
+
+> Read the Product Judgement Gym skill at https://github.com/tanayayv/product-judgement-gym
+> (start with SKILL.md, then the files it references). Every day at 8:00 a.m. Pacific, use it to
+> write my daily read on the latest AI news and send it to me here. If nothing is worth my attention
+> that day, just say so.
+
+Change the time, or ask for delivery by email, Telegram or WhatsApp if your assistant supports it.
+
+- **If your assistant can't open links:** download this repo (Code → Download ZIP) and upload
+  `SKILL.md` and the `references` folder, then send the same prompt.
+- **If your assistant can't schedule tasks:** just ask "Give me today's Product Judgement Gym" each
+  morning, or set it up in an assistant that can (see `references/delivery.md`).
+- **One-off reads:** paste any AI news link and ask "Give me the Product Judgement Gym read on this."
+
 ## Install
 
 Copy the `product-judgement-gym` folder into your agent's skills directory:
